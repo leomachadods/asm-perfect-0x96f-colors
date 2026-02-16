@@ -32,7 +32,7 @@ return {
         local groups = vim.fn.getcompletion("nasm", "highlight")
 
         local opcode = { fg = "#ff7272", bold = false }
-        local symbol = { fg = "#ffca58", bold = false }
+        local symbol = { fg = "#ffd271", bold = false }
         local register = { fg = "#c6e472", bold = false }
         local number = { fg = "#a093e2", bold = false }
         local comment = { fg = "#545452", italic = true }
